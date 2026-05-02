@@ -1,0 +1,44 @@
+/* Custom Readability Fixes */
+
+.hero-banner.style-1::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2); /* Subtle dark overlay */
+    z-index: 0;
+}
+
+.hero-banner.style-1 .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Hero Banner */
+.hero-banner.style-1 .hero-content .title {
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3), 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero-banner.style-1 .hero-content .text {
+    color: #ffffff !important;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Page Banners */
+.dz-bnr-inr.style-1 h1 {
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+/* Content Wrappers with Background Images */
+.content-wrapper.style-4 .content-info .section-head .title,
+.content-wrapper.style-4 .content-info .section-head .sub-title {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Ensure sub-titles are also readable */
+.sub-title {
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
